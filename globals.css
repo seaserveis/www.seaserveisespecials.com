@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --brand-navy: #0b3d91;
+  --brand-white: #ffffff;
+}
+
+body { background: var(--brand-white); color: #0f172a; }
+.container { max-width: 1100px; margin: 0 auto; }
